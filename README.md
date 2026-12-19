@@ -1,4 +1,4 @@
-How many people, vehicles and trucks enter the US across its land borders with Canada and Mexico each month since 1996, nationally and by port. People entering from Canada fell by a fifth in 2025, to 37 million; from Mexico, 183 million. From the Bureau of Transportation Statistics, updated monthly.
+People entering the US from Canada fell by a fifth in 2025, to 37 million; from Mexico, 183 million crossed. How many people, vehicles and trucks enter the US across its land borders with Canada and Mexico each month since 1996, nationally and by port. From the Bureau of Transportation Statistics, updated monthly.
 
 ## What stands out
 

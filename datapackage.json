@@ -1,7 +1,7 @@
 {
   "name": "us-border-crossings",
   "title": "US land border crossings",
-  "description": "How many people, vehicles and trucks enter the US across its land borders with Canada and Mexico each month since 1996, nationally and by port. People entering from Canada fell by a fifth in 2025, to 37 million; from Mexico, 183 million.",
+  "description": "People entering the US from Canada fell by a fifth in 2025, to 37 million; from Mexico, 183 million crossed. How many people, vehicles and trucks enter the US across its land borders with Canada and Mexico each month since 1996, nationally and by port.",
   "keywords": [
     "us border crossings",
     "border crossing statistics",
@@ -206,10 +206,7 @@
         ],
         "mark": {
           "type": "line",
-          "strokeWidth": 2.2,
-          "point": {
-            "size": 14
-          }
+          "strokeWidth": 2.2
         },
         "encoding": {
           "x": {
@@ -236,8 +233,8 @@
                 "From Canada"
               ],
               "range": [
-                "#111827",
-                "#b91c1c"
+                "#8b929d",
+                "#111827"
               ]
             }
           },
