@@ -1025,7 +1025,7 @@ month,border,measure,value,ports_reporting
 2001-04,US-Mexico Border,Trucks,351934,25
 2001-05,US-Canada Border,Buses,16579,78
 2001-05,US-Canada Border,Bus Passengers,455731,78
-2001-05,US-Canada Border,Pedestrians,72849,78
+2001-05,US-Canada Border,Pedestrians,72849,77
 2001-05,US-Canada Border,Personal Vehicle Passengers,6359599,78
 2001-05,US-Canada Border,Personal Vehicles,3117367,78
 2001-05,US-Canada Border,Train Passengers,20813,78
@@ -2193,7 +2193,7 @@ month,border,measure,value,ports_reporting
 2007-05,US-Mexico Border,Trucks,439258,25
 2007-06,US-Canada Border,Buses,14099,87
 2007-06,US-Canada Border,Bus Passengers,382406,87
-2007-06,US-Canada Border,Pedestrians,36541,87
+2007-06,US-Canada Border,Pedestrians,36541,86
 2007-06,US-Canada Border,Personal Vehicle Passengers,5492964,87
 2007-06,US-Canada Border,Personal Vehicles,2704826,87
 2007-06,US-Canada Border,Train Passengers,34247,87
@@ -4821,7 +4821,7 @@ month,border,measure,value,ports_reporting
 2021-02,US-Canada Border,Trains,1593,23
 2021-02,US-Canada Border,Trucks,416544,76
 2021-02,US-Mexico Border,Buses,6000,13
-2021-02,US-Mexico Border,Bus Passengers,56962,13
+2021-02,US-Mexico Border,Bus Passengers,56962,12
 2021-02,US-Mexico Border,Pedestrians,1736710,28
 2021-02,US-Mexico Border,Personal Vehicle Passengers,6183214,26
 2021-02,US-Mexico Border,Personal Vehicles,3973043,26
@@ -4853,7 +4853,7 @@ month,border,measure,value,ports_reporting
 2021-04,US-Canada Border,Trains,1733,23
 2021-04,US-Canada Border,Trucks,456864,74
 2021-04,US-Mexico Border,Buses,7749,13
-2021-04,US-Mexico Border,Bus Passengers,116798,13
+2021-04,US-Mexico Border,Bus Passengers,116798,12
 2021-04,US-Mexico Border,Pedestrians,2218622,28
 2021-04,US-Mexico Border,Personal Vehicle Passengers,7478456,26
 2021-04,US-Mexico Border,Personal Vehicles,4677858,26
@@ -5118,7 +5118,7 @@ month,border,measure,value,ports_reporting
 2022-08,US-Mexico Border,Trucks,637741,21
 2022-09,US-Canada Border,Buses,3145,36
 2022-09,US-Canada Border,Bus Passengers,72724,36
-2022-09,US-Canada Border,Pedestrians,21174,32
+2022-09,US-Canada Border,Pedestrians,21174,31
 2022-09,US-Canada Border,Personal Vehicle Passengers,2700355,83
 2022-09,US-Canada Border,Personal Vehicles,1456462,83
 2022-09,US-Canada Border,Train Passengers,4508,22
@@ -5246,7 +5246,7 @@ month,border,measure,value,ports_reporting
 2023-04,US-Mexico Border,Trucks,577035,21
 2023-05,US-Canada Border,Buses,5065,37
 2023-05,US-Canada Border,Bus Passengers,107049,37
-2023-05,US-Canada Border,Pedestrians,14661,31
+2023-05,US-Canada Border,Pedestrians,14661,30
 2023-05,US-Canada Border,Personal Vehicle Passengers,3229967,81
 2023-05,US-Canada Border,Personal Vehicles,1700690,81
 2023-05,US-Canada Border,Train Passengers,32792,21
@@ -5257,7 +5257,7 @@ month,border,measure,value,ports_reporting
 2023-05,US-Mexico Border,Pedestrians,3334054,28
 2023-05,US-Mexico Border,Personal Vehicle Passengers,11273592,26
 2023-05,US-Mexico Border,Personal Vehicles,6448540,26
-2023-05,US-Mexico Border,Train Passengers,23,2
+2023-05,US-Mexico Border,Train Passengers,23,1
 2023-05,US-Mexico Border,Trains,900,7
 2023-05,US-Mexico Border,Trucks,665779,21
 2023-06,US-Canada Border,Buses,5290,38
@@ -5385,7 +5385,7 @@ month,border,measure,value,ports_reporting
 2024-01,US-Mexico Border,Pedestrians,3275969,26
 2024-01,US-Mexico Border,Personal Vehicle Passengers,11240309,26
 2024-01,US-Mexico Border,Personal Vehicles,6240458,26
-2024-01,US-Mexico Border,Train Passengers,23,3
+2024-01,US-Mexico Border,Train Passengers,23,2
 2024-01,US-Mexico Border,Trains,945,7
 2024-01,US-Mexico Border,Trucks,614698,22
 2024-02,US-Canada Border,Buses,2257,34
@@ -5833,7 +5833,7 @@ month,border,measure,value,ports_reporting
 2026-05,US-Mexico Border,Pedestrians,3771567,28
 2026-05,US-Mexico Border,Personal Vehicle Passengers,11502193,26
 2026-05,US-Mexico Border,Personal Vehicles,6412075,26
-2026-05,US-Mexico Border,Train Passengers,656,4
+2026-05,US-Mexico Border,Train Passengers,656,3
 2026-05,US-Mexico Border,Trains,1007,7
 2026-05,US-Mexico Border,Trucks,636462,22
 2026-06,US-Canada Border,Buses,4266,40

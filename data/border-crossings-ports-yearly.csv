@@ -4929,7 +4929,7 @@ year,port_code,port_name,state,border,measure,value,months_reported
 2001,3801,Detroit,Michigan,US-Canada Border,Trucks,1642042,12
 2001,3802,Port Huron,Michigan,US-Canada Border,Buses,4508,12
 2001,3802,Port Huron,Michigan,US-Canada Border,Bus Passengers,140955,12
-2001,3802,Port Huron,Michigan,US-Canada Border,Pedestrians,0,12
+2001,3802,Port Huron,Michigan,US-Canada Border,Pedestrians,0,11
 2001,3802,Port Huron,Michigan,US-Canada Border,Personal Vehicle Passengers,4698825,12
 2001,3802,Port Huron,Michigan,US-Canada Border,Personal Vehicles,2198962,12
 2001,3802,Port Huron,Michigan,US-Canada Border,Train Passengers,33130,12
@@ -10113,7 +10113,7 @@ year,port_code,port_name,state,border,measure,value,months_reported
 2007,3419,Westhope,North Dakota,US-Canada Border,Trucks,3795,12
 2007,3420,Noonan,North Dakota,US-Canada Border,Buses,6,12
 2007,3420,Noonan,North Dakota,US-Canada Border,Bus Passengers,294,12
-2007,3420,Noonan,North Dakota,US-Canada Border,Pedestrians,0,12
+2007,3420,Noonan,North Dakota,US-Canada Border,Pedestrians,0,11
 2007,3420,Noonan,North Dakota,US-Canada Border,Personal Vehicle Passengers,62074,12
 2007,3420,Noonan,North Dakota,US-Canada Border,Personal Vehicles,34089,12
 2007,3420,Noonan,North Dakota,US-Canada Border,Train Passengers,0,12
@@ -20788,7 +20788,7 @@ year,port_code,port_name,state,border,measure,value,months_reported
 2021,2305,Hidalgo,Texas,US-Mexico Border,Personal Vehicle Passengers,5766003,12
 2021,2305,Hidalgo,Texas,US-Mexico Border,Personal Vehicles,3052268,12
 2021,2305,Hidalgo,Texas,US-Mexico Border,Trucks,687659,12
-2021,2307,Rio Grande City,Texas,US-Mexico Border,Bus Passengers,,1
+2021,2307,Rio Grande City,Texas,US-Mexico Border,Bus Passengers,,0
 2021,2307,Rio Grande City,Texas,US-Mexico Border,Pedestrians,69052,12
 2021,2307,Rio Grande City,Texas,US-Mexico Border,Personal Vehicle Passengers,578963,12
 2021,2307,Rio Grande City,Texas,US-Mexico Border,Personal Vehicles,311885,12
@@ -20893,7 +20893,7 @@ year,port_code,port_name,state,border,measure,value,months_reported
 2021,2604,Nogales,Arizona,US-Mexico Border,Train Passengers,3760,11
 2021,2604,Nogales,Arizona,US-Mexico Border,Trains,679,12
 2021,2604,Nogales,Arizona,US-Mexico Border,Trucks,379106,12
-2021,2606,Sasabe,Arizona,US-Mexico Border,Bus Passengers,,1
+2021,2606,Sasabe,Arizona,US-Mexico Border,Bus Passengers,,0
 2021,2606,Sasabe,Arizona,US-Mexico Border,Pedestrians,844,12
 2021,2606,Sasabe,Arizona,US-Mexico Border,Personal Vehicle Passengers,49561,12
 2021,2606,Sasabe,Arizona,US-Mexico Border,Personal Vehicles,29115,12
@@ -21629,7 +21629,7 @@ year,port_code,port_name,state,border,measure,value,months_reported
 2022,3325,Willow Creek,Montana,US-Canada Border,Personal Vehicles,2396,12
 2022,3401,Pembina,North Dakota,US-Canada Border,Buses,180,12
 2022,3401,Pembina,North Dakota,US-Canada Border,Bus Passengers,4748,12
-2022,3401,Pembina,North Dakota,US-Canada Border,Pedestrians,,1
+2022,3401,Pembina,North Dakota,US-Canada Border,Pedestrians,,0
 2022,3401,Pembina,North Dakota,US-Canada Border,Personal Vehicle Passengers,336121,12
 2022,3401,Pembina,North Dakota,US-Canada Border,Personal Vehicles,149270,12
 2022,3401,Pembina,North Dakota,US-Canada Border,Train Passengers,2076,12
@@ -21921,7 +21921,7 @@ year,port_code,port_name,state,border,measure,value,months_reported
 2023,2303,Eagle Pass,Texas,US-Mexico Border,Pedestrians,944750,12
 2023,2303,Eagle Pass,Texas,US-Mexico Border,Personal Vehicle Passengers,5670402,12
 2023,2303,Eagle Pass,Texas,US-Mexico Border,Personal Vehicles,2794050,12
-2023,2303,Eagle Pass,Texas,US-Mexico Border,Train Passengers,,1
+2023,2303,Eagle Pass,Texas,US-Mexico Border,Train Passengers,,0
 2023,2303,Eagle Pass,Texas,US-Mexico Border,Trains,2869,12
 2023,2303,Eagle Pass,Texas,US-Mexico Border,Trucks,210709,12
 2023,2304,Laredo,Texas,US-Mexico Border,Buses,31804,12
@@ -22060,7 +22060,7 @@ year,port_code,port_name,state,border,measure,value,months_reported
 2023,3004,Blaine,Washington,US-Canada Border,Trucks,356021,12
 2023,3007,Port Angeles,Washington,US-Canada Border,Buses,46,10
 2023,3007,Port Angeles,Washington,US-Canada Border,Bus Passengers,2862,10
-2023,3007,Port Angeles,Washington,US-Canada Border,Pedestrians,,1
+2023,3007,Port Angeles,Washington,US-Canada Border,Pedestrians,,0
 2023,3007,Port Angeles,Washington,US-Canada Border,Personal Vehicle Passengers,41913,4
 2023,3007,Port Angeles,Washington,US-Canada Border,Personal Vehicles,22067,4
 2023,3007,Port Angeles,Washington,US-Canada Border,Trucks,104,4
@@ -22502,7 +22502,7 @@ year,port_code,port_name,state,border,measure,value,months_reported
 2024,2301,Brownsville,Texas,US-Mexico Border,Pedestrians,2988627,12
 2024,2301,Brownsville,Texas,US-Mexico Border,Personal Vehicle Passengers,9209021,12
 2024,2301,Brownsville,Texas,US-Mexico Border,Personal Vehicles,4800377,12
-2024,2301,Brownsville,Texas,US-Mexico Border,Train Passengers,,1
+2024,2301,Brownsville,Texas,US-Mexico Border,Train Passengers,,0
 2024,2301,Brownsville,Texas,US-Mexico Border,Trains,974,12
 2024,2301,Brownsville,Texas,US-Mexico Border,Trucks,304278,12
 2024,2302,Del Rio,Texas,US-Mexico Border,Pedestrians,218443,11
@@ -23675,7 +23675,7 @@ year,port_code,port_name,state,border,measure,value,months_reported
 2026,2303,Eagle Pass,Texas,US-Mexico Border,Pedestrians,1011652,10
 2026,2303,Eagle Pass,Texas,US-Mexico Border,Personal Vehicle Passengers,4298834,10
 2026,2303,Eagle Pass,Texas,US-Mexico Border,Personal Vehicles,2203657,10
-2026,2303,Eagle Pass,Texas,US-Mexico Border,Train Passengers,,1
+2026,2303,Eagle Pass,Texas,US-Mexico Border,Train Passengers,,0
 2026,2303,Eagle Pass,Texas,US-Mexico Border,Trains,3118,10
 2026,2303,Eagle Pass,Texas,US-Mexico Border,Trucks,229677,10
 2026,2304,Laredo,Texas,US-Mexico Border,Buses,24879,10

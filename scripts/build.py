@@ -26,7 +26,7 @@ def num(v):
 
 m = list(csv.DictReader(open(RAW / "monthly.csv", encoding="utf-8")))
 p = list(csv.DictReader(open(RAW / "ports-yearly.csv", encoding="utf-8")))
-if abs(sum(float(x["value"] or 0) for x in m) - sum(float(x["value"] or 0) for x in p)) > 0.5:
+if abs(sum(float(x["total"] or 0) for x in m) - sum(float(x["total"] or 0) for x in p)) > 0.5:
     fail("monthly and port totals differ")
 mo, seen = [], set()
 for x in m:
@@ -34,7 +34,7 @@ for x in m:
     if k in seen:
         fail(f"repeated {k}")
     seen.add(k)
-    mo.append({"month": x["date"][:7], "border": x["border"], "measure": x["measure"], "value": num(x["value"]), "ports_reporting": x["ports"]})
+    mo.append({"month": x["date"][:7], "border": x["border"], "measure": x["measure"], "value": num(x["total"]), "ports_reporting": x["ports"]})
 with open(ROOT / "data" / "border-crossings-monthly.csv", "w", newline="") as f:
     w = csv.DictWriter(f, fieldnames=list(mo[0]), lineterminator="\n")
     w.writeheader()
@@ -46,7 +46,7 @@ for x in p:
         fail(f"repeated {k}")
     seen.add(k)
     po.append({"year": x["year"], "port_code": x["port_code"], "port_name": x["port_name"], "state": x["state"], "border": x["border"],
-               "measure": x["measure"], "value": num(x["value"]), "months_reported": x["months"]})
+               "measure": x["measure"], "value": num(x["total"]), "months_reported": x["months"]})
 with open(ROOT / "data" / "border-crossings-ports-yearly.csv", "w", newline="") as f:
     w = csv.DictWriter(f, fieldnames=list(po[0]), lineterminator="\n")
     w.writeheader()
