@@ -1,0 +1,263 @@
+{
+  "name": "us-border-crossings",
+  "title": "US land border crossings",
+  "description": "How many people, vehicles and trucks enter the US across its land borders with Canada and Mexico each month since 1996, nationally and by port. People entering from Canada fell by a fifth in 2025, to 37 million; from Mexico, 183 million.",
+  "keywords": [
+    "us border crossings",
+    "border crossing statistics",
+    "canada us border traffic",
+    "mexico us border",
+    "port of entry",
+    "bureau of transportation statistics"
+  ],
+  "licenses": [
+    {
+      "name": "US-PD",
+      "title": "Public domain: a work of the US Bureau of Transportation Statistics (data from US Customs and Border Protection).",
+      "path": "https://www.usa.gov/government-works"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Bureau of Transportation Statistics, Border Crossing Entry Data (data.bts.gov keg4-3bc2)",
+      "path": "https://data.bts.gov/Research-and-Statistics/Border-Crossing-Entry-Data/keg4-3bc2"
+    }
+  ],
+  "upkeep": {
+    "mode": "living",
+    "refresh": "monthly",
+    "workflow": ".github/workflows/update.yml",
+    "maxLagDays": 100,
+    "gate": {
+      "resources": {
+        "monthly": {
+          "minRows": 5800,
+          "key": [
+            "month",
+            "border",
+            "measure"
+          ]
+        },
+        "ports": {
+          "minRows": 24000,
+          "key": [
+            "year",
+            "port_code",
+            "measure"
+          ]
+        }
+      }
+    }
+  },
+  "status": "monitored",
+  "resources": [
+    {
+      "path": "data/border-crossings-monthly.csv",
+      "name": "monthly",
+      "title": "Inbound crossings at US land borders by month, border and measure since 1996",
+      "mediatype": "text/csv",
+      "format": "csv",
+      "encoding": "utf-8",
+      "schema": {
+        "primaryKey": [
+          "month",
+          "border",
+          "measure"
+        ],
+        "fields": [
+          {
+            "name": "month",
+            "type": "yearmonth",
+            "description": "Month."
+          },
+          {
+            "name": "border",
+            "type": "string",
+            "description": "US-Canada Border or US-Mexico Border."
+          },
+          {
+            "name": "measure",
+            "type": "string",
+            "description": "What is counted: Personal Vehicle Passengers, Bus Passengers, Train Passengers, Pedestrians (people); Personal Vehicles, Buses, Trucks, Trains (vehicles)."
+          },
+          {
+            "name": "value",
+            "type": "integer",
+            "description": "Inbound crossings that month (people, vehicles or containers, by measure)."
+          },
+          {
+            "name": "ports_reporting",
+            "type": "integer",
+            "description": "Ports of entry with a figure for this measure that month."
+          }
+        ]
+      }
+    },
+    {
+      "path": "data/border-crossings-ports-yearly.csv",
+      "name": "ports",
+      "title": "Inbound crossings by port of entry, measure and year since 1996",
+      "mediatype": "text/csv",
+      "format": "csv",
+      "encoding": "utf-8",
+      "schema": {
+        "primaryKey": [
+          "year",
+          "port_code",
+          "measure"
+        ],
+        "fields": [
+          {
+            "name": "year",
+            "type": "year",
+            "description": "Calendar year (the latest is partial)."
+          },
+          {
+            "name": "port_code",
+            "type": "string",
+            "description": "CBP port code."
+          },
+          {
+            "name": "port_name",
+            "type": "string",
+            "description": "Port of entry."
+          },
+          {
+            "name": "state",
+            "type": "string",
+            "description": "State."
+          },
+          {
+            "name": "border",
+            "type": "string",
+            "description": "US-Canada Border or US-Mexico Border."
+          },
+          {
+            "name": "measure",
+            "type": "string",
+            "description": "What is counted (see the monthly file)."
+          },
+          {
+            "name": "value",
+            "type": "integer",
+            "description": "Inbound crossings that year; empty where the source has no value."
+          },
+          {
+            "name": "months_reported",
+            "type": "integer",
+            "description": "Months with a figure that year."
+          }
+        ]
+      }
+    }
+  ],
+  "views": [
+    {
+      "name": "people",
+      "title": "People entering the US from Canada fell by a fifth in 2025, to 37 million; from Mexico, 183 million",
+      "description": "People crossing into the US at land ports each year (personal vehicle, bus and train passengers and pedestrians), millions, by border, 1996-2025 (complete years). Bureau of Transportation Statistics.",
+      "resources": [
+        "monthly"
+      ],
+      "specType": "vega-lite",
+      "spec": {
+        "width": "container",
+        "height": 320,
+        "transform": [
+          {
+            "filter": {
+              "field": "measure",
+              "oneOf": [
+                "Personal Vehicle Passengers",
+                "Bus Passengers",
+                "Train Passengers",
+                "Pedestrians"
+              ]
+            }
+          },
+          {
+            "calculate": "toNumber(slice(datum.month, 0, 4))",
+            "as": "yr"
+          },
+          {
+            "filter": "datum.yr <= 2025"
+          },
+          {
+            "aggregate": [
+              {
+                "op": "sum",
+                "field": "value",
+                "as": "v"
+              }
+            ],
+            "groupby": [
+              "yr",
+              "border"
+            ]
+          },
+          {
+            "calculate": "datum.v / 1e6",
+            "as": "m"
+          },
+          {
+            "calculate": "datum.border === 'US-Mexico Border' ? 'From Mexico' : 'From Canada'",
+            "as": "label"
+          }
+        ],
+        "mark": {
+          "type": "line",
+          "strokeWidth": 2.2,
+          "point": {
+            "size": 14
+          }
+        },
+        "encoding": {
+          "x": {
+            "field": "yr",
+            "type": "ordinal",
+            "title": null,
+            "axis": {
+              "labelAngle": 0,
+              "labelExpr": "datum.label % 5 === 0 ? datum.label : ''"
+            }
+          },
+          "y": {
+            "field": "m",
+            "type": "quantitative",
+            "title": "People entering the US (millions)"
+          },
+          "color": {
+            "field": "label",
+            "type": "nominal",
+            "title": null,
+            "scale": {
+              "domain": [
+                "From Mexico",
+                "From Canada"
+              ],
+              "range": [
+                "#111827",
+                "#b91c1c"
+              ]
+            }
+          },
+          "tooltip": [
+            {
+              "field": "label",
+              "title": "Border"
+            },
+            {
+              "field": "yr",
+              "title": "Year"
+            },
+            {
+              "field": "m",
+              "title": "Millions",
+              "format": ".1f"
+            }
+          ]
+        }
+      }
+    }
+  ]
+}
