@@ -83,7 +83,7 @@
           {
             "name": "value",
             "type": "integer",
-            "description": "Inbound crossings that month (people, vehicles or containers, by measure)."
+            "description": "Inbound crossings that month (people or vehicles, by measure)."
           },
           {
             "name": "ports_reporting",
@@ -155,7 +155,7 @@
     {
       "name": "people",
       "title": "People entering the US from Canada fell by a fifth in 2025, to 37 million; from Mexico, 183 million",
-      "description": "People crossing into the US at land ports each year (personal vehicle, bus and train passengers and pedestrians), millions, by border, 1996-2025 (complete years). Bureau of Transportation Statistics.",
+      "description": "People crossing into the US at land ports each year (personal vehicle, bus and train passengers and pedestrians), millions, by border, complete years since 1996. Bureau of Transportation Statistics.",
       "resources": [
         "monthly"
       ],
@@ -180,7 +180,19 @@
             "as": "yr"
           },
           {
-            "filter": "datum.yr <= 2025"
+            "joinaggregate": [
+              {
+                "op": "distinct",
+                "field": "month",
+                "as": "months"
+              }
+            ],
+            "groupby": [
+              "yr"
+            ]
+          },
+          {
+            "filter": "datum.months == 12"
           },
           {
             "aggregate": [

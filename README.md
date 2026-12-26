@@ -22,6 +22,7 @@ The same by port of entry (118 ports) and calendar year, with the number of mont
 - **Land ports only**: airports and seaports are not included.
 - **Summing measures**: add the four passenger and pedestrian measures for people; do not add people and vehicles.
 - **The latest year is partial.**
+- **Bus counts are missing for most ports in October 2025.** Only 8 ports on the Canadian border and 5 on the Mexican border have a bus count that month, against about 40 and 15 the month before, so bus figures for 2025 are too low. Buses carry about 2% of the people counted from Canada and 1% from Mexico, so the totals barely change.
 
 ## Source and licence
 
